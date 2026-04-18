@@ -1,0 +1,37 @@
+help.*.txt
+
+local.setup.bat
+local.setup.sh
+
+uvm_dpi.dll
+uvm_dpi.a
+libuvm_dpi.a
+
+# Vivado
+
+xvlog.log
+xvlog.pb
+xelab.log
+xelab.pb
+xsim.jou
+xsim.log
+xsim.dir
+
+*.backup.jou
+*.backup.log
+
+.Xil
+*.wdb
+
+vivado_test/
+
+# Questa
+
+modelsim.ini
+qrun.out
+qrun.log
+transcript
+
+vsim.wlf
+vsim_stacktrace.vstf
+tr_db.log

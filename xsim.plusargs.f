@@ -1,0 +1,1 @@
+--testplusarg UVM_TESTNAME=test_random

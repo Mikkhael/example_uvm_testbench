@@ -1,0 +1,1 @@
+Here are definitions of generic VIPs (Verification IPs), one for each used kind of interface in the DUT (Design Under Test)

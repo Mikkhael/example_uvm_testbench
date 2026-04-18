@@ -1,0 +1,1 @@
+parameter int unsigned DATA_W = 4;
